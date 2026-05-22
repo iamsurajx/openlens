@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+
+  <url>
+    <loc>https://openlens.in/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/about</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/services</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/contact</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/why</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/career</loc>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://openlens.in/services/performance-marketing</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/services/seo</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/services/web-development</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/services/google-ads</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/services/social-media-marketing</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/services/public-relations</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://openlens.in/services/review-and-services</loc>
+    <priority>0.7</priority>
+  </url>
+
+</urlset>
+
+
+
+

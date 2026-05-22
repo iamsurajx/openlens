@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Disallow legal or incomplete pages from ranking
+Disallow: /privacy-policy
+Disallow: /terms-and-conditions
+Disallow: /under-construction
+
+# Yahan apni actual website ka link daalein
+Sitemap: https://openlens.in/sitemap.xml
